@@ -1,5 +1,7 @@
 # Pluto Marketplace v1.2
 
+> **Instalasi dari GitHub lewat Terminal cPanel:** lihat [INSTALASI-DARI-GITHUB.md](INSTALASI-DARI-GITHUB.md).
+
 Alat penyusun bahan ajar interaktif untuk IFP (Interactive Flat Panel), bagian dari ekosistem **Pluto Edukasi** (PLUTO = Perangkat LUnak Tutorial Online). Guru menyusun materi multi-layar dengan teks, gambar, audio, video, text-to-speech bahasa Indonesia, dan aktivitas seret-lepas. Materi itu ditinjau sesama guru, lalu diekspor menjadi paket **Pluto Media (.pluto)** yang diputar offline di **Pluto Player**.
 
 - **Instalasi cPanel:** baca [PANDUAN-INSTALASI.md](PANDUAN-INSTALASI.md)
