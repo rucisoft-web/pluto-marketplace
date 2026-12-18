@@ -1,0 +1,1 @@
+import{D as e,F as t,J as n,X as r,j as i}from"./app-Dn0ixFlk.js";var a=i({__name:`St`,props:{s:{},t:{}},setup(i){return(a,o)=>(t(),e(`span`,{class:n([`badge`,`s-`+i.s])},r(i.t||i.s),3))}});export{a as t};
